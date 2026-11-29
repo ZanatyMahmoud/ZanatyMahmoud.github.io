@@ -41,6 +41,14 @@ for lang, c in content.items():
 <meta name="theme-color" content="#161918">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(c['name'])} — {e(c['title'])}">
 <meta property="og:description" content="{e(c['description'])}"><meta property="og:locale" content="{'ar_SA' if lang == 'ar' else 'en_US'}">
+<meta property="og:image" content="https://zanatymahmoud.github.io/assets/og-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{'محمود أحمد الزناتي — محاسب | المحاسبة المالية — الرياض، السعودية' if lang == 'ar' else 'Mahmoud Ahmed El Zanaty — Accountant | Financial Accounting — Riyadh, Saudi Arabia'}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zanatymahmoud.github.io/assets/og-preview.png">
+<meta name="twitter:image:alt" content="{'محمود أحمد الزناتي — محاسب | المحاسبة المالية — الرياض، السعودية' if lang == 'ar' else 'Mahmoud Ahmed El Zanaty — Accountant | Financial Accounting — Riyadh, Saudi Arabia'}">
 <link rel="alternate" hreflang="ar" href="./index.html"><link rel="alternate" hreflang="en" href="./en.html"><link rel="alternate" hreflang="x-default" href="./index.html">
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <script src="./assets/theme.js"></script>\n<link rel="stylesheet" href="./assets/style.css"><script src="./assets/app.js" defer></script>
