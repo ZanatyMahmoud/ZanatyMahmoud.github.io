@@ -52,3 +52,5 @@ html[data-theme=light] ::selection{background:#75602f;color:#fff}
 @media print{.project-topic{break-inside:avoid}.project-topic::details-content{content-visibility:visible;height:auto}.project-topic>p{display:block!important}.project-topic summary::after{display:none}}
 
 .interests-content{max-width:900px}.interests-content .section-heading{margin-bottom:24px}
+
+.project-card + .project-card{margin-top:28px}

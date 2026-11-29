@@ -85,7 +85,8 @@
       {
         "title": "الأدوات",
         "items": [
-          "Microsoft Excel",
+          "Microsoft Excel — Pivot Tables، Power Pivot، Power Query",
+          "تطوير وتعديل أدوات Python بمساعدة نماذج الذكاء الاصطناعي",
           "Microsoft Office",
           "أنظمة ERP"
         ]
@@ -186,7 +187,26 @@
         "title": "التصميم والمونتاج",
         "text": "أهتم بالتصميم باستخدام Adobe Photoshop وAdobe Illustrator، إلى جانب تحرير الفيديو والمونتاج. أستمتع باستكشاف طرق التعبير عن الأفكار بصريًا وتطوير معرفتي بأدوات التصميم والفيديو."
       }
-    ]
+    ],
+    "automationProject": {
+      "label": "تطبيقات عملية · تطوير بمساعدة الذكاء الاصطناعي",
+      "title": "أدوات لمعالجة\nالبيانات المالية",
+      "text": "أطوّر وأعدّل أدوات Python بالاستعانة بنماذج الذكاء الاصطناعي لتناسب احتياجات عملي. استخدمت هذه الأدوات فعليًا في تنظيف الكشوف البنكية وتصنيف حركاتها واستخراج بيانات الفواتير.",
+      "topics": [
+        {
+          "title": "تنظيف الكشوف البنكية وتصنيفها",
+          "text": "أكيّف الأدوات مع بيانات الكشوف البنكية التي أتعامل معها، لتنظيف البيانات وتنظيمها وتصنيف الحركات وفق احتياجات العمل المحاسبي."
+        },
+        {
+          "title": "استخراج بيانات الفواتير",
+          "text": "أستخدم أدوات أطورها وأعدلها بمساعدة الذكاء الاصطناعي لاستخراج بيانات الفواتير وتجهيزها للمعالجة وفق احتياجي."
+        },
+        {
+          "title": "دوري في تطوير الأدوات",
+          "text": "أحدد المطلوب من الأداة بناءً على احتياجات العمل، وأستعين بنماذج الذكاء الاصطناعي لتطوير الكود وتعديله بما يلائم البيانات والنتيجة المطلوبة."
+        }
+      ]
+    }
   },
   "en": {
     "name": "Mahmoud Ahmed El Zanaty",
@@ -199,7 +219,7 @@
       "About",
       "Experience",
       "Skills",
-      "Project",
+      "Projects",
       "Education",
       "Interests",
       "Contact"
@@ -274,7 +294,8 @@
       {
         "title": "Tools",
         "items": [
-          "Microsoft Excel",
+          "Microsoft Excel — Pivot Tables, Power Pivot, Power Query",
+          "AI-assisted development and adaptation of Python tools",
           "Microsoft Office",
           "ERP systems"
         ]
@@ -375,6 +396,25 @@
         "title": "Design & Video Editing",
         "text": "I am interested in design with Adobe Photoshop and Adobe Illustrator, as well as video editing. I enjoy exploring ways to express ideas visually and developing my knowledge of design and video tools."
       }
-    ]
+    ],
+    "automationProject": {
+      "label": "Practical applications · AI-assisted development",
+      "title": "Tools for processing\nfinancial data",
+      "text": "I develop and adapt Python tools with support from AI models to meet my work requirements. I have used these tools in practice to clean and classify bank statement transactions and extract invoice data.",
+      "topics": [
+        {
+          "title": "Bank statement cleaning and classification",
+          "text": "I adapt tools to the bank statement data I work with, cleaning and organizing the data and classifying transactions according to accounting requirements."
+        },
+        {
+          "title": "Invoice data extraction",
+          "text": "I use tools that I develop and adapt with AI assistance to extract invoice data and prepare it for processing according to my needs."
+        },
+        {
+          "title": "My role in developing the tools",
+          "text": "I define what each tool needs to do based on work requirements, then use AI models to help develop and modify the code to suit the data and intended output."
+        }
+      ]
+    }
   }
 }
