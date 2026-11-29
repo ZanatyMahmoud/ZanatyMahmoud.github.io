@@ -54,3 +54,6 @@ html[data-theme=light] ::selection{background:#75602f;color:#fff}
 .interests-content{max-width:900px}.interests-content .section-heading{margin-bottom:24px}
 
 .project-card + .project-card{margin-top:28px}
+
+/* Keep bilingual skill and project text within responsive grid columns. */
+.skill,.project-copy{min-width:0;overflow-wrap:anywhere}

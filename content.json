@@ -5,7 +5,7 @@
     "title": "محاسب | المحاسبة المالية",
     "direction": " ",
     "location": "الرياض، المملكة العربية السعودية",
-    "description": "الملف المهني لمحمود أحمد الزناتي.",
+    "description": "محمود أحمد الزناتي — محاسب بقطاع المقاولات في الرياض، بخبرة في التسويات البنكية وضريبة القيمة المضافة والمحتوى المحلي وأتمتة معالجة البيانات المالية.",
     "nav": [
       "نبذة",
       "الخبرة",
@@ -79,7 +79,8 @@
         "items": [
           "التسويات ومطابقة الحسابات",
           "التقارير المالية",
-          "إجراءات المراجعة والتدقيق"
+          "إجراءات المراجعة والتدقيق",
+          "إعداد إقرارات ضريبة القيمة المضافة وتقارير المحتوى المحلي"
         ]
       },
       {
@@ -189,17 +190,17 @@
       }
     ],
     "automationProject": {
-      "label": "تطبيقات عملية · تطوير بمساعدة الذكاء الاصطناعي",
+      "label": "تطبيقات عملية · معالجة البيانات المالية",
       "title": "أدوات لمعالجة\nالبيانات المالية",
       "text": "أطوّر وأعدّل أدوات Python بالاستعانة بنماذج الذكاء الاصطناعي لتناسب احتياجات عملي. استخدمت هذه الأدوات فعليًا في تنظيف الكشوف البنكية وتصنيف حركاتها واستخراج بيانات الفواتير.",
       "topics": [
         {
           "title": "تنظيف الكشوف البنكية وتصنيفها",
-          "text": "أكيّف الأدوات مع بيانات الكشوف البنكية التي أتعامل معها، لتنظيف البيانات وتنظيمها وتصنيف الحركات وفق احتياجات العمل المحاسبي."
+          "text": "أكيّف الأدوات لتنظيف بيانات الكشوف البنكية وتنظيمها وتصنيف حركاتها وفق احتياجات العمل المحاسبي، بهدف توحيد صيغ البيانات وتسهيل مراجعتها وتحليلها."
         },
         {
           "title": "استخراج بيانات الفواتير",
-          "text": "أستخدم أدوات أطورها وأعدلها بمساعدة الذكاء الاصطناعي لاستخراج بيانات الفواتير وتجهيزها للمعالجة وفق احتياجي."
+          "text": "أستخدم الأدوات لاستخراج بيانات الفواتير وتجهيزها للمعالجة المحاسبية، بهدف الحد من إعادة الإدخال اليدوي وتسهيل تنظيم البيانات ومراجعتها."
         },
         {
           "title": "دوري في تطوير الأدوات",
@@ -214,7 +215,7 @@
     "title": "Accountant | Financial Accounting",
     "direction": "Financial Analysis & Cost Control",
     "location": "Riyadh, Saudi Arabia",
-    "description": "Professional profile of Mahmoud Ahmed El Zanaty, a construction-sector accountant in Riyadh with experience in reconciliations, reporting and compliance, and an interest in financial analysis and cost control.",
+    "description": "Mahmoud Ahmed El Zanaty — construction-sector accountant in Riyadh with experience in bank reconciliations, VAT, local content reporting and financial data automation.",
     "nav": [
       "About",
       "Experience",
@@ -288,7 +289,8 @@
         "items": [
           "Reconciliations & account matching",
           "Financial reporting",
-          "Audit & review procedures"
+          "Audit & review procedures",
+          "VAT return preparation & local content reporting"
         ]
       },
       {
@@ -398,17 +400,17 @@
       }
     ],
     "automationProject": {
-      "label": "Practical applications · AI-assisted development",
+      "label": "Practical applications · Financial data processing",
       "title": "Tools for processing\nfinancial data",
       "text": "I develop and adapt Python tools with support from AI models to meet my work requirements. I have used these tools in practice to clean and classify bank statement transactions and extract invoice data.",
       "topics": [
         {
           "title": "Bank statement cleaning and classification",
-          "text": "I adapt tools to the bank statement data I work with, cleaning and organizing the data and classifying transactions according to accounting requirements."
+          "text": "I adapt tools to clean and organize bank statement data and classify transactions according to accounting requirements, aiming to standardize data formats and make review and analysis easier."
         },
         {
           "title": "Invoice data extraction",
-          "text": "I use tools that I develop and adapt with AI assistance to extract invoice data and prepare it for processing according to my needs."
+          "text": "I use the tools to extract invoice data and prepare it for accounting workflows, aiming to reduce manual re-entry and make the data easier to organize and review."
         },
         {
           "title": "My role in developing the tools",
