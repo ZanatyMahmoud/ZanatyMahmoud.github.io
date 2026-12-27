@@ -1,0 +1,3 @@
+# Bilingual CVs
+Run `python3 build.py` then `node cv/test.mjs` from the project root on Linux x64 with Node 24, npm and poppler-utils installed. The Pages job builds all variants before uploading the site. The old PDF URLs resolve to the ATS files.
+Edit the ar and en sections in content.json. Name, location, email, links, current title and dates, education, languages and courses feed both the website and PDFs. The cv object holds the condensed CV copy, including role, project summaries, skills and selected job details. Update those when the longer portfolio copy changes. Check both languages. Keep CV_PHONE unset for public builds. The previous cv-source backups are unused.

@@ -1,16 +1,13 @@
-"""Regenerate both static language pages using Python 3 standard library."""
+"""Build both languages and their CV files using Python, Node and Poppler."""
 import json
-import base64
+import subprocess
 from pathlib import Path
 from html import escape
 ROOT = Path(__file__).resolve().parent
 content = json.loads((ROOT / 'content.json').read_text(encoding='utf-8'))
-# PDFs are stored losslessly as Base64 source for text-only repository transfers.
-cv_dir = ROOT / 'assets' / 'cv'
-cv_dir.mkdir(parents=True, exist_ok=True)
-for cv_lang in ('ar', 'en'):
-    encoded = (ROOT / 'cv-source' / f'{cv_lang}.pdf.b64').read_text().strip()
-    (cv_dir / f'Mahmoud-El-Zanaty-CV-{cv_lang.upper()}.pdf').write_bytes(base64.b64decode(encoded, validate=True))
+# The existing Pages job calls this entry point. Fail before publishing incomplete PDFs.
+subprocess.run(['npm','ci','--ignore-scripts','--no-audit','--no-fund'],cwd=ROOT/'cv',check=True)
+subprocess.run(['node','build.mjs'],cwd=ROOT/'cv',check=True)
 ids = ['about', 'experience', 'skills', 'project', 'education', 'interests', 'contact']
 def e(value):
     return escape(str(value))
@@ -52,6 +49,7 @@ for lang, c in content.items():
 <link rel="alternate" hreflang="ar" href="./index.html"><link rel="alternate" hreflang="en" href="./en.html"><link rel="alternate" hreflang="x-default" href="./index.html">
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <script src="./assets/theme.js"></script>\n<link rel="stylesheet" href="./assets/style.css"><script src="./assets/app.js" defer></script>
+<link rel="stylesheet" href="./assets/cv-dialog.css"><script defer src="./assets/cv-dialog.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">{e(c['skip'])}</a>
@@ -82,7 +80,7 @@ for lang, c in content.items():
 <section id="project" class="section container">{heading('04',c['nav'][3],c['projectTitle'])}<article class="project-card"><div class="project-index" aria-hidden="true">01<span>2024</span></div><div class="project-copy"><p class="eyebrow">{e(c['projectLabel'])}</p><h3>{lines(c['projectName'])}</h3><p>{e(c['projectText'])}</p><div class="project-topics">{project_sections}</div></div></article><article class="project-card" id="financial-data-tools"><div class="project-index" aria-hidden="true">02</div><div class="project-copy"><p class="eyebrow">{e(automation['label'])}</p><h3>{lines(automation['title'])}</h3><p>{e(automation['text'])}</p><div class="project-topics">{automation_topics}</div></div></article></section>
 <section id="education" class="section section-tinted"><div class="container">{heading('05',c['nav'][4],c['educationTitle'])}<div class="education-grid"><div><article class="degree"><p class="eyebrow"><bdi>2020–2024</bdi></p><h3>{e(c['degree'])}</h3><p>{e(c['school'])}</p><p class="grade">{e(c['grade'])}</p><p>{e(c['finalGrade'])}</p></article><div class="languages"><h3>{e(c['languagesLabel'])}</h3><ul>{languages}</ul></div></div><div class="courses"><h3>{e(c['coursesLabel'])}</h3><ul>{courses}</ul></div></div></div></section>
 <section id="interests" class="section container"><div class="interests-content">{heading('06',c['nav'][5],c['interestsTitle'])}<p>{e(c['interestsIntro'])}</p><div class="project-topics">{interest_sections}</div></div></section>
-<section id="contact" class="section container contact">{heading('07',c['nav'][6],c['contactTitle'])}<p>{e(c['contactText'])}</p><a class="email-link" href="mailto:acc.m.zanaty@gmail.com" aria-label="{e(c['emailLabel'])}: acc.m.zanaty@gmail.com"><bdi>acc.m.zanaty@gmail.com</bdi><span aria-hidden="true">↗</span></a><div class="actions professional-links"><a class="button secondary" href="https://www.linkedin.com/in/zanaty-mahmoud-m7z001" target="_blank" rel="noopener noreferrer">{'صفحتي على LinkedIn' if lang == 'ar' else 'My LinkedIn profile'}<span aria-hidden="true">↗</span></a></div><div class="contact-bottom"><p>{e(c['location'])}</p><a class="button secondary print-button" href="./assets/cv/Mahmoud-El-Zanaty-CV-{lang.upper()}.pdf" download="General-Accountant-Mahmoud-El-Zanaty-CV-{lang.upper()}.pdf">{'تحميل السيرة الذاتية PDF' if lang == 'ar' else 'Download CV (PDF)'}<span aria-hidden="true">↓</span></a></div></section>
+<section id="contact" class="section container contact">{heading('07',c['nav'][6],c['contactTitle'])}<p>{e(c['contactText'])}</p><a class="email-link" href="mailto:{e(c['email'])}" aria-label="{e(c['emailLabel'])}: {e(c['email'])}"><bdi>{e(c['email'])}</bdi><span aria-hidden="true">↗</span></a><div class="actions professional-links"><a class="button secondary" href="{e(c['linkedin'])}" target="_blank" rel="noopener noreferrer">{'صفحتي على LinkedIn' if lang == 'ar' else 'My LinkedIn profile'}<span aria-hidden="true">↗</span></a></div><div class="contact-bottom"><p>{e(c['location'])}</p><a class="button secondary print-button" href="./assets/cv/Mahmoud-El-Zanaty-CV-{lang.upper()}.pdf" download="General-Accountant-Mahmoud-El-Zanaty-CV-{lang.upper()}.pdf">{'تحميل السيرة الذاتية PDF' if lang == 'ar' else 'Download CV (PDF)'}<span aria-hidden="true">↓</span></a></div></section>
 </main><footer class="container footer"><p>{e(c['footer'])}</p><a href="#top">{e(c['backTop'])} ↑</a></footer>
 </body></html>'''
     (ROOT / ('index.html' if lang == 'ar' else 'en.html')).write_text(html, encoding='utf-8')

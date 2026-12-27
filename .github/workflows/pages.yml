@@ -19,8 +19,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: cv/package-lock.json
+      - name: Install PDF checks
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Build both languages
         run: python3 build.py
+      - name: Check bilingual CV dialogs
+        run: node cv/test.mjs
       - name: Prepare public files
         run: |
           mkdir -p _site

@@ -208,7 +208,61 @@
           "text": "أحدد المطلوب من الأداة بناءً على احتياجات العمل، وأستعين بنماذج الذكاء الاصطناعي لتطوير الكود وتعديله بما يلائم البيانات والنتيجة المطلوبة."
         }
       ]
-    }
+    },
+    "cv": {
+      "role": "محاسب مالي",
+      "head": [
+        "الملخص المهني",
+        "الخبرة العملية",
+        "مشاريع مختارة",
+        "التعليم",
+        "المهارات",
+        "الدورات التدريبية",
+        "اللغات"
+      ],
+      "summary": "محاسب مالي بخبرة في قطاع المقاولات بالسعودية ومكتب محاسبة قانوني في مصر. أراجع حسابات البنوك والموردين، وأعد تقارير الرواتب، وأستخدم إكسل وبايثون لتنظيم بيانات المعاملات وتسهيل مراجعتها.",
+      "jobs": [
+        "شركة مقاولات · الإدارة المالية · الرياض، السعودية",
+        "المحاسبة والمراجعة",
+        "مكتب محاسبة قانوني · مصر"
+      ],
+      "tasks": [
+        "أجري التسويات البنكية اليومية والشهرية، وأبحث أسباب الفروق وأسجل قيود التسوية.",
+        "أطابق أرصدة الموردين وسلف الموظفين والعهد النقدية مع المستندات المؤيدة.",
+        "أحلل مسيرات الرواتب وأعد تقارير المحتوى المحلي المتعلقة بتكاليف القوى العاملة.",
+        "أجهز كشوف الحسابات والفواتير للمراجع الخارجي وأشارك في أعمال الإقفال الشهري."
+      ],
+      "office": "عملت في المكتب بالتوازي مع دراسة المحاسبة، وواصلت العمل بعد التخرج في عام 2024.",
+      "projects": [
+        [
+          "معالجة الكشوف البنكية والفواتير",
+          "أعدل أدوات بايثون بمساعدة الذكاء الاصطناعي لتصنيف الحركات البنكية واستخراج بيانات الفواتير وتجهيزها للمراجعة في إكسل."
+        ],
+        [
+          "دراسة جدوى مصنع لتجميع الألواح الشمسية",
+          "قدرت تكاليف الاستثمار والتشغيل ضمن مشروع التخرج، وأعددت قائمة دخل تقديرية لثلاث سنوات وحسبت فترة الاسترداد وصافي القيمة الحالية ومعدل العائد الداخلي."
+        ]
+      ],
+      "skills": [
+        [
+          "المحاسبة",
+          "القيود اليومية، ومطابقة الحسابات، والإهلاك، والمستحقات والمقدمات"
+        ],
+        [
+          "الالتزام",
+          "إقرارات ضريبة القيمة المضافة، وتقارير المحتوى المحلي، ومستندات المراجعة"
+        ],
+        [
+          "الأدوات",
+          "Excel (PivotTables, Power Query, Power Pivot), ERP, Python"
+        ]
+      ],
+      "extra": "مخصصات منافع الموظفين، والقوائم الإلزامية للمشتريات، وتقارير دلالة المنشأ",
+      "officeDate": "نوفمبر 2020 – مارس 2025"
+    },
+    "email": "acc.m.zanaty@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/zanaty-mahmoud-m7z001",
+    "site": "zanatymahmoud.github.io"
   },
   "en": {
     "name": "Mahmoud Ahmed El Zanaty",
@@ -419,6 +473,60 @@
           "text": "I define what each tool needs to do based on work requirements, then use AI models to help develop and modify the code to suit the data and intended output."
         }
       ]
-    }
+    },
+    "cv": {
+      "role": "Financial Accountant",
+      "head": [
+        "Professional summary",
+        "Experience",
+        "Selected projects",
+        "Education",
+        "Skills",
+        "Training",
+        "Languages"
+      ],
+      "summary": "Financial accountant with experience in Saudi construction and public accounting in Egypt. I reconcile bank and supplier accounts, prepare payroll reports and use Excel and Python to organize transaction data for review.",
+      "jobs": [
+        "Construction company · Finance Department · Riyadh, Saudi Arabia",
+        "Public accounting",
+        "Certified public accounting office · Egypt"
+      ],
+      "tasks": [
+        "Reconcile bank accounts daily and monthly, investigate discrepancies and post adjusting entries.",
+        "Review supplier balances, employee advances and petty cash against supporting documents.",
+        "Analyze payroll records and prepare local content reports on labor costs.",
+        "Compile account statements and invoices for external auditors and support month-end closing."
+      ],
+      "office": "Worked at the firm while studying accounting and continued after graduation in 2024.",
+      "projects": [
+        [
+          "Bank statements and invoices",
+          "I adapt Python tools with AI assistance to classify bank transactions and extract invoice data for review in Excel."
+        ],
+        [
+          "Solar panel assembly plant",
+          "For my graduation project, I estimated capital and operating costs, prepared a three-year income forecast and assessed payback, NPV and IRR."
+        ]
+      ],
+      "skills": [
+        [
+          "Accounting",
+          "Journal entries, account reconciliations, depreciation, accruals and prepayments"
+        ],
+        [
+          "Compliance",
+          "VAT returns, local content reporting and audit documentation"
+        ],
+        [
+          "Tools",
+          "Excel (PivotTables, Power Query, Power Pivot), ERP systems and Python"
+        ]
+      ],
+      "extra": "Employee benefit provisions, mandatory procurement lists and reporting on country of origin",
+      "officeDate": "Nov 2020 – Mar 2025"
+    },
+    "email": "acc.m.zanaty@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/zanaty-mahmoud-m7z001",
+    "site": "zanatymahmoud.github.io"
   }
 }

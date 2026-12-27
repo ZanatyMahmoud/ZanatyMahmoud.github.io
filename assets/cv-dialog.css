@@ -1,0 +1,28 @@
+html:has(.cv-dialog[open]){overflow:hidden}
+.cv-dialog{width:min(505px,94vw);max-width:none;max-height:92vh;max-height:92dvh;padding:24px 30px 30px;border:1px solid var(--border);border-radius:3px;color:var(--text);background:var(--bg);font:inherit;line-height:1.5;overscroll-behavior:contain;box-shadow:0 25px 80px #0003}
+.cv-dialog::backdrop{background:rgba(10,14,12,.66);backdrop-filter:blur(4px)}
+.cv-top{display:flex;justify-content:space-between;align-items:center}
+.cv-dismiss{height:38px;width:38px;font:24px Arial;color:var(--text);border:1px solid var(--border);background:none;border-radius:3px}
+.cv-dialog h2{font-size:1.65rem;margin:12px 0 18px}
+.cv-dialog fieldset{min-width:0;margin:0 0 20px;padding:0;border:0}
+.cv-dialog legend{padding:0;color:var(--muted);font-size:.88rem;margin-bottom:8px}
+.cv-lang,.cv-actions{display:flex;gap:10px}
+.cv-lang label,.cv-actions a{flex:1}
+.cv-dialog label{display:flex;align-items:center;gap:12px;font-size:.93rem;cursor:pointer;border-radius:3px;padding:10px 14px;border:1px solid var(--border)}
+.cv-dialog label:hover,.cv-dialog .cv-dismiss:hover,.cv-dialog label:has(:checked){border-color:var(--accent)}
+.cv-dialog label:has(:checked){background:var(--surface);color:var(--accent)}
+.cv-dialog input{flex:none;appearance:none;width:16px;height:16px;margin:0;border-radius:50%;border:1px solid var(--muted)}
+.cv-dialog input:checked{border:1px solid var(--accent);background:var(--accent);box-shadow:inset 0 0 0 3px var(--surface)}
+.cv-types label+label{margin-top:7px}
+.cv-types small{display:block;color:var(--muted);font-size:.82rem;margin-top:2px}
+.cv-types bdi{font-size:.74rem;letter-spacing:.06em;margin-inline-start:5px}
+.cv-actions .button{padding-inline:8px;gap:9px}
+@media(max-width:480px),(max-height:720px){
+ .cv-dialog{padding:14px 16px 18px}
+ .cv-dialog h2{font-size:1.3rem;margin:6px 0 12px}
+ .cv-dialog fieldset{margin-bottom:14px}
+ .cv-dialog label{padding:8px 10px;gap:9px}
+ .cv-actions .button{font-size:.8rem;min-height:45px;gap:5px}
+}
+@media(forced-colors:active){.cv-dialog input{appearance:auto}}
+@media print{.cv-dialog,.cv-dialog::backdrop{display:none!important}}

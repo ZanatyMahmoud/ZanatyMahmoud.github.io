@@ -1,0 +1,40 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box; margin:0; padding:0}
+html,body{color-scheme:light;background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{--navy:#142e45;--teal:#006963;--ink:#213443;--muted:#415664;--line:#b3c7c9;font:var(--size,11pt)/1.31 Latin,Arabic,sans-serif;color:var(--ink);width:210mm;padding:10mm 11mm 0 14mm}
+body:lang(ar){padding:10mm 14mm 0 11mm;line-height:1.48}
+body:before{content:'';position:absolute;top:10mm;bottom:auto;height:276mm;inset-inline-start:7mm;width:1.15mm;background:linear-gradient(var(--navy) 10%,var(--teal) 10% 34%,#c2d2d3 34%)}
+main,article,aside{display:flex;flex-direction:column;justify-content:space-between}
+main{height:276mm;gap:3mm}
+header{border-bottom:1.6pt solid var(--navy);padding-bottom:3.2mm}
+h1{font-size:24pt;line-height:1.25;color:var(--navy)}
+h1:lang(ar){line-height:1.5}
+h3{font-size:13.5pt;color:var(--teal);font-weight:600}
+nav{display:flex;align-items:center;gap:2.6mm;font-size:9.5pt;margin-top:2.6mm}
+nav>*+*{border-inline-start:1px solid #9bb2b6;padding-inline-start:2.6mm}
+a{color:var(--navy);text-decoration:none}
+h2{font-size:1.06em;display:flex;align-items:center;gap:3mm;color:var(--teal);margin-bottom:1.6mm;text-transform:uppercase;letter-spacing:.95pt}
+h2:lang(ar){letter-spacing:normal;font-size:1.16em}
+h2:after{content:'';height:.65pt;flex:1;background:var(--line)}
+b,strong{color:var(--navy);font-weight:700}
+.row{display:flex;justify-content:space-between;align-items:baseline;font-size:1.06em}
+small{color:var(--muted);font-size:.93em}
+time{font-size:9.6pt;color:var(--muted);font-weight:600}
+ul{padding-inline-start:4.8mm;margin:1.4mm 0 2.5mm}
+li::marker{color:var(--teal)}
+li+li,p+p{margin-top:.8mm}
+.split{display:grid;grid-template-columns:55mm 1fr;gap:6mm;flex:1;min-height:0}
+article{grid-area:1/2}
+aside{grid-area:1/1;padding-inline-end:4mm;border-inline-end:1px solid var(--line)}
+aside b,aside small,aside span{display:block}
+aside p+p{margin-top:3.2mm}
+aside,article{gap:2.8mm}
+.split article section:last-child p+p{margin-top:2mm}
+.Brief p,.Brief li{line-height:1.5}
+.Full h2{margin-bottom:1mm}
+:lang(ar){font-feature-settings:"liga" 0,"clig" 0,"calt" 0,"dlig" 0,"rlig" 0}
+nav:lang(ar)>*+*{border:0;border-right:1px solid #9bb2b6;padding:0 2.6mm 0 0}
+aside:lang(ar) small{text-align:right}
+.Pro article{line-height:1.49}
+.Pro article:lang(ar){line-height:1.63}
+.Pro article li+li{margin-top:1.7mm}
